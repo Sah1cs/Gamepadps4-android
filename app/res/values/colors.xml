@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg">#1a1a2e</color>
+    <color name="surface">#16213e</color>
+    <color name="accent">#0f3460</color>
+    <color name="text">#e94560</color>
+    <color name="text_secondary">#ffffff</color>
+    <color name="button_pressed">#533483</color>
+    <color name="stick_bg">#2a2a40</color>
+    <color name="stick_knob">#e94560</color>
+    <color name="dpad">#3a3a5a</color>
+</resources>

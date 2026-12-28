@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PS4 Gamepad</string>
+
+    <!-- Connection screen -->
+    <string name="title_connection">Выберите подключение</string>
+    <string name="btn_usb">USB (провод)</string>
+    <string name="btn_bluetooth">Bluetooth</string>
+    <string name="btn_instructions">Инструкция</string>
+    <string name="status_ready">Готово к подключению</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_connected">Подключено</string>
+    <string name="status_disconnected">Отключено</string>
+    <string name="error_bluetooth_off">Bluetooth выключен. Включите его в настройках.</string>
+    <string name="error_no_device">Устройство не найдено</string>
+
+    <!-- Gamepad screen -->
+    <string name="title_gamepad">Геймпад PS4</string>
+    <string name="btn_disconnect">Отключиться</string>
+    <string name="lbl_connection">Подключение:</string>
+    <string name="lbl_mode_usb">USB</string>
+    <string name="lbl_mode_bluetooth">Bluetooth</string>
+
+    <!-- Instructions -->
+    <string name="title_instructions">Инструкция</string>
+    <string name="instructions_text">
+1. Установите приложение на телефон.\n
+2. На компьютере запустите приёмник геймпада (например, DS4Windows, ScpToolkit или vlastní сервер на Python).\n
+3. Выберите способ подключения:\n
+   • USB — подключите телефон кабелем к ПК (режим аксессуара USB).\n
+   • Bluetooth — включите Bluetooth на телефоне и на ПК, sparьте устройства.\n
+4. Нажмите «Подключить».\n
+5. Используйте экран телефона как геймпад PS4.\n
+\n
+Стильки, кнопки и триггеры работают как на оригинальном DualShock 4.
+    </string>
+    <string name="btn_ok">Понятно</string>
+</resources>

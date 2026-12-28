@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_connection"
+            android:textSize="30sp"
+            android:textColor="@color/text"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btn_usb"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_usb"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/accent"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_bluetooth"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_bluetooth"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/accent"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_instructions"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_instructions"
+            android:textSize="18sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_ready"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:alpha="0.8" />
+    </LinearLayout>
+
+</FrameLayout>

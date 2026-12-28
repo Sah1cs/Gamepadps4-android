@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/lbl_connection"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lbl_connection"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/lbl_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lbl_mode_usb"
+            android:textSize="16sp"
+            android:textColor="@color/text"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_disconnect"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_disconnect"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface" />
+    </LinearLayout>
+
+    <!-- Gamepad area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="8dp">
+
+        <!-- Left side: D-pad + left stick -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <com.ps4gamepad.DpadView
+                android:id="@+id/dpad"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_marginBottom="24dp" />
+
+            <com.ps4gamepad.StickView
+                android:id="@+id/stick_left"
+                android:layout_width="120dp"
+                android:layout_height="120dp" />
+        </LinearLayout>
+
+        <!-- Center: system buttons + touchpad -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/btn_share"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="SHARE"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:backgroundTint="@color/surface"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btn_ps"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="PS"
+                    android:textSize="18sp"
+                    android:textColor="@color/text"
+                    android:backgroundTint="@color/accent"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btn_options"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="OPTIONS"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:backgroundTint="@color/surface" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/touchpad"
+                android:layout_width="260dp"
+                android:layout_height="120dp"
+                android:background="@color/surface" />
+        </LinearLayout>
+
+        <!-- Right side: action buttons + right stick -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <com.ps4gamepad.StickView
+                android:id="@+id/stick_right"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginBottom="24dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_triangle"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:text="△"
+                        android:textSize="24sp"
+                        android:textColor="@color/text_secondary"
+                        android:backgroundTint="@color/surface"
+                        android:layout_margin="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_circle"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:text="◯"
+                        android:textSize="24sp"
+                        android:textColor="@color/text_secondary"
+                        android:backgroundTint="@color/surface"
+                        android:layout_margin="4dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_cross"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:text="✕"
+                        android:textSize="24sp"
+                        android:textColor="@color/text_secondary"
+                        android:backgroundTint="@color/surface"
+                        android:layout_margin="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_square"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:text="□"
+                        android:textSize="24sp"
+                        android:textColor="@color/text_secondary"
+                        android:backgroundTint="@color/surface"
+                        android:layout_margin="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Shoulder buttons top -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btn_l1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="L1"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btn_r1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="R1"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="16dp">
+
+        <Button
+            android:id="@+id/btn_l2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="L2"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btn_r2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="R2"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:backgroundTint="@color/surface"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+</FrameLayout>

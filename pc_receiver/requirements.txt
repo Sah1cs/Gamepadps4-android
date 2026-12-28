@@ -1,0 +1,3 @@
+# PS4 Gamepad PC Receiver — requirements
+evdev>=1.5.0   # Linux virtual gamepad (uinput)
+PyBluez>=0.22  # optional, for Bluetooth RFCOMM mode
